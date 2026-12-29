@@ -1,6 +1,6 @@
 # KVM BotPanel
 
-**A responsive, reusable bot-monitoring interface — a KingVMai portfolio case study.**
+**A responsive, reusable bot-monitoring interface — a KamVMai portfolio case study.**
 
 **Project status:** Owner-accepted local UI prototype. The approved interface and documentation scope was completed on 10 November 2026. Updated theme and recovery checks passed on 11 November 2026. **Not deployed and not connected to a trading engine.**
 
@@ -55,4 +55,4 @@ KVM BotPanel is a verified **local UI reference**, not a public SaaS application
 
 The private source code is not published or licensed through this showcase. The full working project remains in a separate private repository.
 
-**KingVMai · Project portfolio · November 2026**
+**KamVMai · Project portfolio · November 2026**
